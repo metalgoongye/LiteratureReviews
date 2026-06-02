@@ -1,0 +1,2412 @@
+{
+ "version": "1.0.0",
+ "kind": "knowledge",
+ "project": {
+  "name": "김슬기(2025) 「도시 빈집 및 지역회복력에 관한 공간경제 분석」 — 지식 베이스 목차",
+  "languages": [
+   "markdown"
+  ],
+  "frameworks": [
+   "karpathy-wiki"
+  ],
+  "description": "Knowledge graph for 김슬기(2025) 「도시 빈집 및 지역회복력에 관한 공간경제 분석」 — 지식 베이스 목차",
+  "analyzedAt": "2026-06-02T08:37:19.238778+00:00",
+  "gitCommitHash": ""
+ },
+ "nodes": [
+  {
+   "id": "article:appendix-seoul-sejong-highway",
+   "type": "article",
+   "name": "부록 — 한국 도시 클러스터에 공간 CGE 적용",
+   "filePath": "appendix-seoul-sejong-highway.md",
+   "summary": "원제: *Application of Spatial CGE Model for Urban Clusters in South Korea: Does Seoul-Sejong Highway Development Facilitate Regional Economic Cohesion?*",
+   "tags": [
+    "[부록",
+    "공간CGE",
+    "구조 (structure)",
+    "서울세종고속도로",
+    "지역통합]"
+   ],
+   "complexity": "simple",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "spatial-housing-cge",
+     "essay2-vacant-conversion-cge",
+     "spatial-spillover"
+    ],
+    "category": "구조 (Structure)",
+    "content": "---\ntitle: 부록 — 서울–세종 고속도로와 지역 경제 통합\ncategory: 구조\ntags: [부록, 공간CGE, 서울세종고속도로, 지역통합]\n---\n\n# 부록 — 한국 도시 클러스터에 공간 CGE 적용\n\n원제: *Application of Spatial CGE Model for Urban Clusters in South Korea: Does Seoul-Sejong Highway Development Facilitate Regional Economic Cohesion?*\n\n## 내용\n[[spatial-housing-cge]]와 같은 계열의 공간 CGE 모형을 한국 도시 클러스터에 적용해, **서울–세종 고속도로** 개발이 지역 경제 통합(cohesion)을 촉진하는지 분석한 사례 연구. 본문 [[essay2-vacant-conversion-cge]]의 방법론을 교통 인프라 맥락으로 확장하며, [[spatial-spillover]]가 핵심 분석 대상이다.\n",
+    "backlinks": [
+     "article:overview",
+     "article:spatial-housing-cge"
+    ]
+   }
+  },
+  {
+   "id": "article:core-structure",
+   "type": "article",
+   "name": "중심지 공간구조 (Spatial Core Structure)",
+   "filePath": "core-structure.md",
+   "summary": "지역 내 경제 **중심지(core)**의 수와 공간적 배치. [[essay3-core-resilience]]의 핵심 독립변수.",
+   "tags": [
+    "[중심지",
+    "개념 (concepts)",
+    "공간구조",
+    "군집중심]",
+    "다중중심",
+    "단일중심"
+   ],
+   "complexity": "simple",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "essay3-core-resilience",
+     "spatial-spillover",
+     "regional-resilience",
+     "finding-resilience-ranking"
+    ],
+    "category": "개념 (Concepts)",
+    "content": "---\ntitle: 중심지 공간구조 (Core Structure)\ncategory: 개념\ntags: [중심지, 공간구조, 단일중심, 다중중심, 군집중심]\n---\n\n# 중심지 공간구조 (Spatial Core Structure)\n\n지역 내 경제 **중심지(core)**의 수와 공간적 배치. [[essay3-core-resilience]]의 핵심 독립변수.\n\n유형(회복력 낮음→높음):\n1. 중심지 없는 지역(non-core)\n2. 단일 중심(single-core)\n3. 다중 중심(multi-core)\n4. **군집 중심(clustered-core)** — 다수 중심지가 공간적으로 군집, 인접 우수지역과 상호작용해 시너지 극대화([[spatial-spillover]]).\n\n→ [[regional-resilience]]에 미치는 영향은 [[finding-resilience-ranking]].\n",
+    "backlinks": [
+     "article:essay3-core-resilience",
+     "article:finding-resilience-ranking",
+     "article:oecd-regions",
+     "article:overview",
+     "article:policy-implications",
+     "article:regional-resilience",
+     "article:spatial-spillover"
+    ]
+   }
+  },
+  {
+   "id": "article:crime-mediation",
+   "type": "article",
+   "name": "범죄 매개 외부효과 (Crime-Mediated Externality)",
+   "filePath": "crime-mediation.md",
+   "summary": "빈집이 집값에 미치는 영향의 **간접 경로**. 빈집이 범죄 위험을 높이고(매개변수), 높아진 범죄 위험이 다시 주변 [[finding-price-effects]](집값)를 떨어뜨린다.",
+   "tags": [
+    "[범죄",
+    "개념 (concepts)",
+    "매개효과",
+    "외부효과",
+    "주택가격]"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "finding-price-effects",
+     "novh",
+     "ravh",
+     "spatial-spillover",
+     "essay1-crime-externalities",
+     "spatial-econometrics"
+    ],
+    "category": "개념 (Concepts)",
+    "content": "---\ntitle: 범죄 매개 외부효과\ncategory: 개념\ntags: [범죄, 매개효과, 외부효과, 주택가격]\n---\n\n# 범죄 매개 외부효과 (Crime-Mediated Externality)\n\n빈집이 집값에 미치는 영향의 **간접 경로**. 빈집이 범죄 위험을 높이고(매개변수), 높아진 범죄 위험이 다시 주변 [[finding-price-effects]](집값)를 떨어뜨린다.\n\n- [[novh]]: 개별 빈집의 국지적 범죄 위험 경로.\n- [[ravh]]: 빈집 군집이 범죄를 매개하는 광역 경로 → [[spatial-spillover]].\n\n[[essay1-crime-externalities]]의 핵심 메커니즘이며, 직접효과와 구분되는 **매개효과**로 추정된다([[spatial-econometrics]]).\n",
+    "backlinks": [
+     "article:essay1-crime-externalities",
+     "article:finding-price-effects",
+     "article:novh",
+     "article:overview",
+     "article:policy-implications",
+     "article:ravh",
+     "article:spatial-econometrics"
+    ]
+   }
+  },
+  {
+   "id": "article:daejeon-metropolitan-area",
+   "type": "article",
+   "name": "대전 대도시권 (Daejeon Metropolitan Area, DMA)",
+   "filePath": "daejeon-metropolitan-area.md",
+   "summary": "[[essay2-vacant-conversion-cge]]의 분석 대상 지역. **구도심**(쇠퇴·[[urban-shrinkage]])과 **신도심**으로 나뉘며, 빈집 정비 정책 시나리오가 두 권역에 미치는 차별적 효과와 인접 시장 [[spatial-spillover]]를 [[spatial-housing-cge]]로 시뮬레이션한다(2020–2029)...",
+   "tags": [
+    "[대전",
+    "구도심",
+    "방법·데이터 (methods & data)",
+    "분석대상",
+    "신도심]"
+   ],
+   "complexity": "simple",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "essay2-vacant-conversion-cge",
+     "urban-shrinkage",
+     "spatial-spillover",
+     "spatial-housing-cge",
+     "finding-policy-simulation"
+    ],
+    "category": "방법·데이터 (Methods & Data)",
+    "content": "---\ntitle: 대전 대도시권 (DMA)\ncategory: 방법·데이터\ntags: [대전, 분석대상, 구도심, 신도심]\n---\n\n# 대전 대도시권 (Daejeon Metropolitan Area, DMA)\n\n[[essay2-vacant-conversion-cge]]의 분석 대상 지역. **구도심**(쇠퇴·[[urban-shrinkage]])과 **신도심**으로 나뉘며, 빈집 정비 정책 시나리오가 두 권역에 미치는 차별적 효과와 인접 시장 [[spatial-spillover]]를 [[spatial-housing-cge]]로 시뮬레이션한다(2020–2029). 결과는 [[finding-policy-simulation]].\n",
+    "backlinks": [
+     "article:essay2-vacant-conversion-cge",
+     "article:finding-policy-simulation",
+     "article:overview",
+     "article:spatial-housing-cge",
+     "article:urban-shrinkage"
+    ]
+   }
+  },
+  {
+   "id": "article:essay1-crime-externalities",
+   "type": "article",
+   "name": "에세이 1 — 빈집의 범죄 매개 외부효과",
+   "filePath": "essay1-crime-externalities.md",
+   "summary": "원제: *Exploring Crime-Mediated Externalities of Vacant Housing: Evidence from Urban Shrinkage and Redevelopment Zones* (논문 2장)",
+   "tags": [
+    "[빈집",
+    "구조 (structure)",
+    "범죄",
+    "에세이1]",
+    "외부효과",
+    "주택가격"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "novh",
+     "urban-shrinkage",
+     "ravh",
+     "crime-mediation",
+     "finding-price-effects",
+     "novh",
+     "ravh",
+     "spatial-spillover",
+     "spatial-econometrics",
+     "policy-implications"
+    ],
+    "category": "구조 (Structure)",
+    "content": "---\ntitle: 에세이 1 — 빈집의 범죄 매개 외부효과\ncategory: 구조\ntags: [빈집, 외부효과, 범죄, 주택가격, 에세이1]\n---\n\n# 에세이 1 — 빈집의 범죄 매개 외부효과\n\n원제: *Exploring Crime-Mediated Externalities of Vacant Housing: Evidence from Urban Shrinkage and Redevelopment Zones* (논문 2장)\n\n## 연구 질문\n빈집이 주변 집값을 떨어뜨리는 경로에 **범죄 위험**이 매개로 끼어 있는가? 그리고 빈집의 **발생 원인**에 따라 메커니즘이 다른가?\n\n## 핵심 구분\n- [[novh]] — 자연발생 빈집(도시축소 과정, [[urban-shrinkage]])\n- [[ravh]] — 정비사업 구역 빈집(정부 주도 재개발)\n\n## 발견\n빈집은 인근 집값을 **직접** 떨어뜨릴 뿐 아니라 [[crime-mediation]] 경로로 **간접적으로도** 떨어뜨린다. 구체 수치는 [[finding-price-effects]] 참조.\n\n- [[novh]]는 *개별 빈집*의 국지적 범죄 위험으로 작동 → 동네 안전 인식 훼손.\n- [[ravh]]는 *여러 빈집의 공간적 군집*이 범죄를 매개 → 더 넓은 스케일로 사회적 결속·지역 경제 매력 훼손. → [[spatial-spillover]]\n\n## 방법\n헤도닉 가격모형 + 매개효과 분석, [[spatial-econometrics]] 기법.\n\n## 함의\n발생 유형과 공간적 맥락(국지적/군집형)에 따른 맞춤형 빈집 정책 필요. → [[policy-implications]]\n",
+    "backlinks": [
+     "article:crime-mediation",
+     "article:finding-price-effects",
+     "article:novh",
+     "article:overview",
+     "article:ravh",
+     "article:spatial-econometrics",
+     "article:urban-shrinkage"
+    ]
+   }
+  },
+  {
+   "id": "article:essay2-vacant-conversion-cge",
+   "type": "article",
+   "name": "에세이 2 — 빈집 정비(공급 전환) 정책의 지역 파급효과",
+   "filePath": "essay2-vacant-conversion-cge.md",
+   "summary": "원제: *Impact of Vacant Housing Conversion Policy on the Regional Housing Market: A Dynamic Spatial Housing-CGE Analysis* (논문 3장)",
+   "tags": [
+    "CGE",
+    "[빈집정비",
+    "구조 (structure)",
+    "대전",
+    "에세이2]",
+    "주택공급"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "daejeon-metropolitan-area",
+     "spatial-housing-cge",
+     "stock-flow-housing",
+     "finding-policy-simulation",
+     "spatial-spillover",
+     "policy-implications"
+    ],
+    "category": "구조 (Structure)",
+    "content": "---\ntitle: 에세이 2 — 빈집 정비 정책의 지역 파급 (공간 CGE)\ncategory: 구조\ntags: [빈집정비, 주택공급, CGE, 대전, 에세이2]\n---\n\n# 에세이 2 — 빈집 정비(공급 전환) 정책의 지역 파급효과\n\n원제: *Impact of Vacant Housing Conversion Policy on the Regional Housing Market: A Dynamic Spatial Housing-CGE Analysis* (논문 3장)\n\n## 연구 질문\n빈집을 *유효 주택 공급*으로 전환하는 정부 정책이 지역 주택시장(수요·가격·후생)에 어떤 파급을 일으키나? — [[daejeon-metropolitan-area]] 대상.\n\n## 방법\n직접 개발한 **동태 [[spatial-housing-cge]]** 모형으로 2020–2029 정책 시뮬레이션. 이론적 토대는 [[stock-flow-housing]].\n\n## 시나리오와 발견\n구도심/신도심/동시/권역 전체/교통병행 등 시나리오별 효과는 [[finding-policy-simulation]]에 정리. 핵심은 정책 효과가 대상 시장에 머물지 않고 주변으로 **[[spatial-spillover]]**된다는 점.\n\n## 함의\n기존 주택 자산의 전략적 활용 + 공간 파급 고려. 교통개발 병행 시 효과 극대화이나 인근 시장 부정적 파급의 트레이드오프. → [[policy-implications]]\n",
+    "backlinks": [
+     "article:appendix-seoul-sejong-highway",
+     "article:daejeon-metropolitan-area",
+     "article:finding-policy-simulation",
+     "article:overview",
+     "article:spatial-housing-cge",
+     "article:stock-flow-housing",
+     "article:urban-shrinkage"
+    ]
+   }
+  },
+  {
+   "id": "article:essay3-core-resilience",
+   "type": "article",
+   "name": "에세이 3 — 중심지 공간구조와 지역 경제 회복력",
+   "filePath": "essay3-core-resilience.md",
+   "summary": "원제: *How Spatial Core Structures Shape Regional Economic Resilience to Recessionary Shocks?* (논문 4장)",
+   "tags": [
+    "OECD",
+    "[지역회복력",
+    "구조 (structure)",
+    "금융위기",
+    "에세이3]",
+    "중심지구조"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "core-structure",
+     "oecd-regions",
+     "spatial-spillover",
+     "finding-resilience-ranking",
+     "industrial-variety",
+     "regional-resilience",
+     "policy-implications"
+    ],
+    "category": "구조 (Structure)",
+    "content": "---\ntitle: 에세이 3 — 중심지 공간구조와 지역 경제 회복력\ncategory: 구조\ntags: [지역회복력, 중심지구조, 금융위기, OECD, 에세이3]\n---\n\n# 에세이 3 — 중심지 공간구조와 지역 경제 회복력\n\n원제: *How Spatial Core Structures Shape Regional Economic Resilience to Recessionary Shocks?* (논문 4장)\n\n## 연구 질문\n2008 글로벌 금융위기 충격에서 빨리 회복한 지역은 어떤 **[[core-structure]]**를 가졌나? — [[oecd-regions]] 대상.\n\n## 발견\n회복력 순서: 중심지 없는 지역 < 단일 중심 < 다중 중심 < **군집 중심(clustered-core)**. 군집·인접 우수지역과의 상호작용이 **시너지**([[spatial-spillover]])를 낳는다. 상세는 [[finding-resilience-ranking]].\n\n산업 측면은 [[industrial-variety]]:\n- 지식기반 서비스업 → 혁신·고부가가치로 회복력 강화\n- 내수 중심 산업 → 침체기 안정적 수요로 충격 완화\n- 비연관 다양성 → 외부 충격 완충(다각화 확대될수록 가속)\n- 서비스업 내 연관 다양성 → 안정적이나 효과 제한적\n\n## 함의\n[[regional-resilience]] 강화를 위해 행정 경계를 초월한 **공간 통합 정책** 필요. → [[policy-implications]]\n",
+    "backlinks": [
+     "article:core-structure",
+     "article:finding-resilience-ranking",
+     "article:industrial-variety",
+     "article:oecd-regions",
+     "article:overview",
+     "article:regional-resilience"
+    ]
+   }
+  },
+  {
+   "id": "article:finding-policy-simulation",
+   "type": "article",
+   "name": "결과 — 빈집 정비 정책 시뮬레이션 (에세이 2)",
+   "filePath": "finding-policy-simulation.md",
+   "summary": "[[essay2-vacant-conversion-cge]] · [[spatial-housing-cge]] · [[daejeon-metropolitan-area]] (연평균):",
+   "tags": [
+    "CGE",
+    "[결과",
+    "결과·함의 (findings & implications)",
+    "대전]",
+    "정책시뮬레이션"
+   ],
+   "complexity": "simple",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "essay2-vacant-conversion-cge",
+     "spatial-housing-cge",
+     "daejeon-metropolitan-area",
+     "spatial-spillover",
+     "policy-implications"
+    ],
+    "category": "결과·함의 (Findings & Implications)",
+    "content": "---\ntitle: 결과 — 정책 시뮬레이션 (에세이 2)\ncategory: 결과·함의\ntags: [결과, 정책시뮬레이션, CGE, 대전]\n---\n\n# 결과 — 빈집 정비 정책 시뮬레이션 (에세이 2)\n\n[[essay2-vacant-conversion-cge]] · [[spatial-housing-cge]] · [[daejeon-metropolitan-area]] (연평균):\n\n| 정책 대상 | 주택수요 | 주택가격 |\n|---|---|---|\n| 구도심 정비 | +0.038% | −0.881% |\n| 신도심 정비 | +0.023% | −0.41% |\n| 구+신도심 동시 | +0.023~0.033% | −0.881% / −0.409% |\n| 대전 권역 전체 포괄 | +0.007~1.018%(대전 집중) | 효과 분산, 인근 영향 미미 |\n| 구도심 정비 + 교통개발 병행 | +0.047%(최대), 후생 +5.541% | 인근 시장 큰 부정적 파급 |\n\n핵심: 정책 효과가 대상 시장을 넘어 주변으로 **[[spatial-spillover]]**된다. 교통 병행 시 효과 극대화 ↔ 인근 피해의 트레이드오프. → [[policy-implications]]\n",
+    "backlinks": [
+     "article:daejeon-metropolitan-area",
+     "article:essay2-vacant-conversion-cge",
+     "article:policy-implications",
+     "article:spatial-housing-cge",
+     "article:spatial-spillover"
+    ]
+   }
+  },
+  {
+   "id": "article:finding-price-effects",
+   "type": "article",
+   "name": "결과 — 빈집의 가격 효과 (에세이 1)",
+   "filePath": "finding-price-effects.md",
+   "summary": "[[essay1-crime-externalities]]의 실증 결과([[crime-mediation]] 매개 경로, 평균 조건 기준):",
+   "tags": [
+    "[결과",
+    "결과·함의 (findings & implications)",
+    "빈집",
+    "집값",
+    "추정치]"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "essay1-crime-externalities",
+     "crime-mediation",
+     "novh",
+     "ravh",
+     "novh",
+     "ravh",
+     "spatial-spillover",
+     "policy-implications"
+    ],
+    "category": "결과·함의 (Findings & Implications)",
+    "content": "---\ntitle: 결과 — 빈집의 가격 효과 (에세이 1)\ncategory: 결과·함의\ntags: [결과, 집값, 빈집, 추정치]\n---\n\n# 결과 — 빈집의 가격 효과 (에세이 1)\n\n[[essay1-crime-externalities]]의 실증 결과([[crime-mediation]] 매개 경로, 평균 조건 기준):\n\n| 효과 | [[novh]] | [[ravh]] |\n|---|---|---|\n| 빈집과 거리 1km 가까워질 때(범죄 매개) | −0.45% | −0.04% |\n| 반경 500m 내 빈집 1채 증가(간접) | −0.04% | −0.02% |\n\n- [[novh]]: 개별 빈집의 국지적 범죄 위험 경로가 큼.\n- [[ravh]]: 군집을 통한 광역 [[spatial-spillover]]가 특징.\n\n해석: 한계효과 절댓값은 작아 보여도 공간 누적·파급을 합치면 의미가 커진다. → [[policy-implications]]\n",
+    "backlinks": [
+     "article:crime-mediation",
+     "article:essay1-crime-externalities",
+     "article:novh",
+     "article:policy-implications",
+     "article:ravh",
+     "article:spatial-econometrics"
+    ]
+   }
+  },
+  {
+   "id": "article:finding-resilience-ranking",
+   "type": "article",
+   "name": "결과 — 회복력 순위와 결정요인 (에세이 3)",
+   "filePath": "finding-resilience-ranking.md",
+   "summary": "[[essay3-core-resilience]] · [[oecd-regions]] · 2008 금융위기 대상.",
+   "tags": [
+    "[결과",
+    "결과·함의 (findings & implications)",
+    "산업다양성]",
+    "중심지구조",
+    "회복력"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "essay3-core-resilience",
+     "oecd-regions",
+     "regional-resilience",
+     "spatial-spillover",
+     "core-structure",
+     "industrial-variety",
+     "policy-implications"
+    ],
+    "category": "결과·함의 (Findings & Implications)",
+    "content": "---\ntitle: 결과 — 회복력 순위 (에세이 3)\ncategory: 결과·함의\ntags: [결과, 회복력, 중심지구조, 산업다양성]\n---\n\n# 결과 — 회복력 순위와 결정요인 (에세이 3)\n\n[[essay3-core-resilience]] · [[oecd-regions]] · 2008 금융위기 대상.\n\n## 중심지 구조별 [[regional-resilience]] (낮음→높음)\n중심지 없음 < 단일 중심 < 다중 중심 < **군집 중심(clustered-core)** — 군집·인접 우수지역과의 [[spatial-spillover]] 시너지가 핵심. → [[core-structure]]\n\n## 산업 요인 ([[industrial-variety]])\n- 지식기반 서비스업: 혁신·고부가가치로 회복력 강화\n- 내수 중심 산업: 침체기 안정적 수요로 충격 완화\n- 비연관 다양성: 외부 충격 완충(다각화 확대될수록 가속)\n- 서비스업 내 연관 다양성: 안정적이나 효과 제한적\n\n→ [[policy-implications]]\n",
+    "backlinks": [
+     "article:core-structure",
+     "article:essay3-core-resilience",
+     "article:industrial-variety",
+     "article:oecd-regions",
+     "article:policy-implications",
+     "article:regional-resilience",
+     "article:spatial-spillover"
+    ]
+   }
+  },
+  {
+   "id": "article:industrial-variety",
+   "type": "article",
+   "name": "산업 특화·다양성 (Industrial Specialization & Variety)",
+   "filePath": "industrial-variety.md",
+   "summary": "[[essay3-core-resilience]]에서 [[regional-resilience]]을 설명하는 산업 구조 요인.",
+   "tags": [
+    "[산업다양성",
+    "개념 (concepts)",
+    "관련다양성",
+    "비관련다양성",
+    "특화]"
+   ],
+   "complexity": "simple",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "essay3-core-resilience",
+     "regional-resilience",
+     "finding-resilience-ranking"
+    ],
+    "category": "개념 (Concepts)",
+    "content": "---\ntitle: 산업 특화·다양성 (Industrial Specialization & Variety)\ncategory: 개념\ntags: [산업다양성, 관련다양성, 비관련다양성, 특화]\n---\n\n# 산업 특화·다양성 (Industrial Specialization & Variety)\n\n[[essay3-core-resilience]]에서 [[regional-resilience]]을 설명하는 산업 구조 요인.\n\n- **특화**: 지식기반 서비스업(혁신·고부가가치)은 회복력 강화, 내수 중심 산업은 침체기 안정적 수요로 충격 완화.\n- **비연관 다양성(unrelated variety)**: 산업 간 독립성을 높여 외부 충격 완충 → 다각화가 확대될수록 회복력 증대 가속.\n- **연관 다양성(related variety)**: 서비스업 내 지식확산·자원재배치로 안정적이나 효과는 비연관 다양성보다 **제한적**.\n\n상세 결과: [[finding-resilience-ranking]].\n",
+    "backlinks": [
+     "article:essay3-core-resilience",
+     "article:finding-resilience-ranking",
+     "article:oecd-regions",
+     "article:overview",
+     "article:policy-implications",
+     "article:regional-resilience"
+    ]
+   }
+  },
+  {
+   "id": "article:novh",
+   "type": "article",
+   "name": "자연발생 빈집 (NOVH, Naturally Occurring Vacant Housing)",
+   "filePath": "novh.md",
+   "summary": "[[urban-shrinkage]](도시축소: 인구·산업 쇠퇴) 과정에서 **자연적으로** 발생한 빈집. 정부 개입과 무관하게 시장·인구 변화로 생긴다.",
+   "tags": [
+    "NOVH]",
+    "[빈집",
+    "개념 (concepts)",
+    "도시축소"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "urban-shrinkage",
+     "essay1-crime-externalities",
+     "ravh",
+     "finding-price-effects",
+     "ravh",
+     "crime-mediation"
+    ],
+    "category": "개념 (Concepts)",
+    "content": "---\ntitle: 자연발생 빈집 (NOVH)\ncategory: 개념\ntags: [빈집, 도시축소, NOVH]\n---\n\n# 자연발생 빈집 (NOVH, Naturally Occurring Vacant Housing)\n\n[[urban-shrinkage]](도시축소: 인구·산업 쇠퇴) 과정에서 **자연적으로** 발생한 빈집. 정부 개입과 무관하게 시장·인구 변화로 생긴다.\n\n## 특징 ([[essay1-crime-externalities]])\n- *개별 빈집*이 유발하는 **국지적 범죄 위험**을 통해 주변 집값을 떨어뜨린다 → 동네 안전 인식 훼손.\n- 거리 효과가 [[ravh]]보다 강함(거리 1km 가까워질 때 범죄 매개로 −0.45%). 상세 [[finding-price-effects]].\n\n대비 개념: [[ravh]]. 작동 경로: [[crime-mediation]].\n",
+    "backlinks": [
+     "article:crime-mediation",
+     "article:essay1-crime-externalities",
+     "article:essay1-crime-externalities",
+     "article:finding-price-effects",
+     "article:finding-price-effects",
+     "article:overview",
+     "article:policy-implications",
+     "article:ravh",
+     "article:ravh",
+     "article:urban-shrinkage"
+    ]
+   }
+  },
+  {
+   "id": "article:oecd-regions",
+   "type": "article",
+   "name": "OECD 지역 (OECD Regions)",
+   "filePath": "oecd-regions.md",
+   "summary": "[[essay3-core-resilience]]의 분석 대상. 2008 글로벌 금융위기 충격에 대한 [[regional-resilience]]을 지역별로 비교하며, [[core-structure]]와 [[industrial-variety]]가 회복력에 미치는 영향을 추정한다. 결과는 [[finding-resilience-ranking]].",
+   "tags": [
+    "[OECD",
+    "금융위기",
+    "방법·데이터 (methods & data)",
+    "지역",
+    "회복력]"
+   ],
+   "complexity": "simple",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "essay3-core-resilience",
+     "regional-resilience",
+     "core-structure",
+     "industrial-variety",
+     "finding-resilience-ranking"
+    ],
+    "category": "방법·데이터 (Methods & Data)",
+    "content": "---\ntitle: OECD 지역 (분석 대상)\ncategory: 방법·데이터\ntags: [OECD, 지역, 금융위기, 회복력]\n---\n\n# OECD 지역 (OECD Regions)\n\n[[essay3-core-resilience]]의 분석 대상. 2008 글로벌 금융위기 충격에 대한 [[regional-resilience]]을 지역별로 비교하며, [[core-structure]]와 [[industrial-variety]]가 회복력에 미치는 영향을 추정한다. 결과는 [[finding-resilience-ranking]].\n",
+    "backlinks": [
+     "article:essay3-core-resilience",
+     "article:finding-resilience-ranking",
+     "article:overview",
+     "article:regional-resilience"
+    ]
+   }
+  },
+  {
+   "id": "article:overview",
+   "type": "article",
+   "name": "논문 개요",
+   "filePath": "overview.md",
+   "summary": "김슬기(2025) 「도시 빈집 및 지역회복력에 관한 공간경제 분석」(*Spatial Economic Analysis on Urban Housing Vacancy and Regional Resilience*)은 서울대학교 경제학 박사학위논문이며, 독립된 세 편의 논문(essay)과 부록으로 구성된 **논문집형** 학위논문이다.",
+   "tags": [
+    "[공간경제",
+    "개요",
+    "구조 (structure)",
+    "김슬기2025]",
+    "박사학위논문"
+   ],
+   "complexity": "complex",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "spatial-spillover",
+     "essay1-crime-externalities",
+     "novh",
+     "ravh",
+     "crime-mediation",
+     "essay2-vacant-conversion-cge",
+     "spatial-housing-cge",
+     "daejeon-metropolitan-area",
+     "essay3-core-resilience",
+     "core-structure",
+     "industrial-variety",
+     "regional-resilience",
+     "oecd-regions",
+     "appendix-seoul-sejong-highway",
+     "spatial-econometrics",
+     "spatial-housing-cge",
+     "policy-implications",
+     "urban-shrinkage"
+    ],
+    "category": "구조 (Structure)",
+    "content": "---\ntitle: 논문 개요 — 도시 빈집 및 지역회복력에 관한 공간경제 분석\ncategory: 구조\ntags: [공간경제, 박사학위논문, 개요, 김슬기2025]\n---\n\n# 논문 개요\n\n김슬기(2025) 「도시 빈집 및 지역회복력에 관한 공간경제 분석」(*Spatial Economic Analysis on Urban Housing Vacancy and Regional Resilience*)은 서울대학교 경제학 박사학위논문이며, 독립된 세 편의 논문(essay)과 부록으로 구성된 **논문집형** 학위논문이다.\n\n## 관통하는 명제\n**공간(空間)이라는 렌즈로 도시 문제를 본다.** 빈집이 *어디에* 어떻게 모여 있는지, 도시 중심지가 *어떤 공간 구조로* 배치돼 있는지가 — 주택가격·정책효과·경제 회복력을 좌우한다. 세 편 모두 **행정구역 경계를 넘어선 공간적 상호작용(파급·군집·시너지)**을 공통 키워드로 삼는다. → [[spatial-spillover]]\n\n## 구성\n- [[essay1-crime-externalities]] — 빈집이 주변 집값에 미치는 외부효과를, 발생 유형([[novh]] vs [[ravh]])과 [[crime-mediation]] 경로로 규명.\n- [[essay2-vacant-conversion-cge]] — 빈집을 유효 공급으로 전환하는 정책의 지역 파급을 [[spatial-housing-cge]]로 시뮬레이션([[daejeon-metropolitan-area]]).\n- [[essay3-core-resilience]] — [[core-structure]]와 [[industrial-variety]]가 [[regional-resilience]]에 미치는 영향을 [[oecd-regions]] 대상으로 분석.\n- [[appendix-seoul-sejong-highway]] — 공간 CGE의 한국 적용 사례.\n\n## 방법론\n공간계량경제학([[spatial-econometrics]])과 동태 공간연산일반균형모형([[spatial-housing-cge]])을 사용. 종합 함의는 [[policy-implications]].\n\n주요어: 빈집, 도시축소([[urban-shrinkage]]), 외부효과, 주택정책, 지역회복력, 도시공간구조, 중심지 구조, 동태 공간연산일반균형모형.\n",
+    "backlinks": [
+     "article:policy-implications",
+     "article:spatial-spillover"
+    ]
+   }
+  },
+  {
+   "id": "article:policy-implications",
+   "type": "article",
+   "name": "종합 정책 함의",
+   "filePath": "policy-implications.md",
+   "summary": "세 에세이가 수렴하는 정책 메시지:",
+   "tags": [
+    "[정책함의",
+    "결과·함의 (findings & implications)",
+    "공간통합",
+    "빈집정책",
+    "회복력]"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "novh",
+     "ravh",
+     "crime-mediation",
+     "finding-price-effects",
+     "finding-policy-simulation",
+     "core-structure",
+     "industrial-variety",
+     "finding-resilience-ranking",
+     "spatial-spillover",
+     "overview"
+    ],
+    "category": "결과·함의 (Findings & Implications)",
+    "content": "---\ntitle: 종합 정책 함의\ncategory: 결과·함의\ntags: [정책함의, 공간통합, 빈집정책, 회복력]\n---\n\n# 종합 정책 함의\n\n세 에세이가 수렴하는 정책 메시지:\n\n1. **빈집 정책**: 단순 철거가 아니라 발생 유형([[novh]]/[[ravh]])·[[crime-mediation]]·공간 군집을 함께 고려한 맞춤형 접근([[finding-price-effects]]). 기존 주택 자산의 전략적 활용 + 공간 파급 고려([[finding-policy-simulation]]).\n2. **지역 회복력**: 단일 도시가 아니라 중심지들의 공간적 배치·군집([[core-structure]])과 산업 구성([[industrial-variety]])이 위기 대응력을 결정([[finding-resilience-ranking]]).\n3. **관통 원칙**: 도시·지역 정책은 행정구역 단위가 아니라 **공간적 상호작용([[spatial-spillover]]) 단위**로 설계돼야 한다.\n\n전체 맥락은 [[overview]].\n",
+    "backlinks": [
+     "article:essay1-crime-externalities",
+     "article:essay2-vacant-conversion-cge",
+     "article:essay3-core-resilience",
+     "article:finding-policy-simulation",
+     "article:finding-price-effects",
+     "article:finding-resilience-ranking",
+     "article:overview",
+     "article:spatial-spillover"
+    ]
+   }
+  },
+  {
+   "id": "article:ravh",
+   "type": "article",
+   "name": "정비사업 구역 빈집 (RAVH, Redevelopment-Area Vacant Housing)",
+   "filePath": "ravh.md",
+   "summary": "정부 주도 **도시정비(재개발·재정비)** 과정에서 발생한 빈집. 사업 추진 과정에서 거주민이 빠져나가며 구역 내에 집단적으로 나타난다.",
+   "tags": [
+    "RAVH]",
+    "[빈집",
+    "개념 (concepts)",
+    "재개발",
+    "정비사업"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "essay1-crime-externalities",
+     "crime-mediation",
+     "spatial-spillover",
+     "novh",
+     "finding-price-effects",
+     "novh"
+    ],
+    "category": "개념 (Concepts)",
+    "content": "---\ntitle: 정비사업 구역 빈집 (RAVH)\ncategory: 개념\ntags: [빈집, 재개발, 정비사업, RAVH]\n---\n\n# 정비사업 구역 빈집 (RAVH, Redevelopment-Area Vacant Housing)\n\n정부 주도 **도시정비(재개발·재정비)** 과정에서 발생한 빈집. 사업 추진 과정에서 거주민이 빠져나가며 구역 내에 집단적으로 나타난다.\n\n## 특징 ([[essay1-crime-externalities]])\n- *여러 빈집의 **공간적 군집***이 범죄를 매개([[crime-mediation]])해 외부효과를 유발 → 사회적 결속과 지역 경제 매력을 더 넓은 스케일에서 훼손한다. → [[spatial-spillover]]\n- 개별 거리 효과는 [[novh]]보다 작지만(−0.04%), 군집 효과가 특징. 상세 [[finding-price-effects]].\n\n대비 개념: [[novh]].\n",
+    "backlinks": [
+     "article:crime-mediation",
+     "article:essay1-crime-externalities",
+     "article:essay1-crime-externalities",
+     "article:finding-price-effects",
+     "article:finding-price-effects",
+     "article:novh",
+     "article:novh",
+     "article:overview",
+     "article:policy-implications",
+     "article:spatial-spillover"
+    ]
+   }
+  },
+  {
+   "id": "article:regional-resilience",
+   "type": "article",
+   "name": "지역 경제 회복력 (Regional Economic Resilience)",
+   "filePath": "regional-resilience.md",
+   "summary": "경기 침체·외부 충격(예: 2008 글로벌 금융위기)에 대해 지역 경제가 **버티고 회복하는 능력**. [[essay3-core-resilience]]의 종속 개념이다.",
+   "tags": [
+    "[회복력",
+    "개념 (concepts)",
+    "금융위기",
+    "지역경제",
+    "충격]"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "essay3-core-resilience",
+     "core-structure",
+     "industrial-variety",
+     "spatial-spillover",
+     "finding-resilience-ranking",
+     "oecd-regions"
+    ],
+    "category": "개념 (Concepts)",
+    "content": "---\ntitle: 지역 경제 회복력 (Regional Economic Resilience)\ncategory: 개념\ntags: [회복력, 지역경제, 금융위기, 충격]\n---\n\n# 지역 경제 회복력 (Regional Economic Resilience)\n\n경기 침체·외부 충격(예: 2008 글로벌 금융위기)에 대해 지역 경제가 **버티고 회복하는 능력**. [[essay3-core-resilience]]의 종속 개념이다.\n\n회복력을 좌우하는 요인:\n- 공간 구조: [[core-structure]] (군집 중심일수록 ↑)\n- 산업 구성: [[industrial-variety]] (비연관 다양성·지식기반 서비스가 ↑)\n- 인접 지역과의 [[spatial-spillover]] 시너지\n\n측정·순위는 [[finding-resilience-ranking]], 대상은 [[oecd-regions]].\n",
+    "backlinks": [
+     "article:core-structure",
+     "article:essay3-core-resilience",
+     "article:finding-resilience-ranking",
+     "article:industrial-variety",
+     "article:oecd-regions",
+     "article:overview"
+    ]
+   }
+  },
+  {
+   "id": "article:spatial-econometrics",
+   "type": "article",
+   "name": "공간계량경제 추정 (Spatial Econometrics)",
+   "filePath": "spatial-econometrics.md",
+   "summary": "공간 자기상관·공간 의존성을 반영해 변수 간 관계를 추정하는 방법군. [[essay1-crime-externalities]]에서 빈집→[[crime-mediation]]→집값([[finding-price-effects]])의 직접·간접(매개) 효과를 추정하는 데 쓰인다. [[spatial-spillover]]를 명시적으로 모형화한다는 점이 핵심.",
+   "tags": [
+    "[공간계량",
+    "매개효과",
+    "방법·데이터 (methods & data)",
+    "추정]",
+    "헤도닉"
+   ],
+   "complexity": "simple",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "essay1-crime-externalities",
+     "crime-mediation",
+     "finding-price-effects",
+     "spatial-spillover"
+    ],
+    "category": "방법·데이터 (Methods & Data)",
+    "content": "---\ntitle: 공간계량경제 추정 (Spatial Econometrics)\ncategory: 방법·데이터\ntags: [공간계량, 헤도닉, 매개효과, 추정]\n---\n\n# 공간계량경제 추정 (Spatial Econometrics)\n\n공간 자기상관·공간 의존성을 반영해 변수 간 관계를 추정하는 방법군. [[essay1-crime-externalities]]에서 빈집→[[crime-mediation]]→집값([[finding-price-effects]])의 직접·간접(매개) 효과를 추정하는 데 쓰인다. [[spatial-spillover]]를 명시적으로 모형화한다는 점이 핵심.\n",
+    "backlinks": [
+     "article:crime-mediation",
+     "article:essay1-crime-externalities",
+     "article:overview"
+    ]
+   }
+  },
+  {
+   "id": "article:spatial-housing-cge",
+   "type": "article",
+   "name": "동태 공간연산일반균형 모형 (Dynamic Spatial Housing-CGE)",
+   "filePath": "spatial-housing-cge.md",
+   "summary": "저자가 직접 개발한 **동태 공간 CGE** 모형. 주택시장을 공간적으로 분할하고, 정책 충격이 지역 간 일반균형을 통해 어떻게 전파되는지를 동태적으로 시뮬레이션한다. 주택 모듈은 [[stock-flow-housing]]에 기초.",
+   "tags": [
+    "[CGE",
+    "공간모형",
+    "동태",
+    "방법·데이터 (methods & data)",
+    "일반균형",
+    "정책시뮬레이션]"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "stock-flow-housing",
+     "essay2-vacant-conversion-cge",
+     "daejeon-metropolitan-area",
+     "appendix-seoul-sejong-highway",
+     "finding-policy-simulation",
+     "spatial-spillover"
+    ],
+    "category": "방법·데이터 (Methods & Data)",
+    "content": "---\ntitle: 동태 공간연산일반균형 모형 (Spatial Housing-CGE)\ncategory: 방법·데이터\ntags: [CGE, 일반균형, 공간모형, 동태, 정책시뮬레이션]\n---\n\n# 동태 공간연산일반균형 모형 (Dynamic Spatial Housing-CGE)\n\n저자가 직접 개발한 **동태 공간 CGE** 모형. 주택시장을 공간적으로 분할하고, 정책 충격이 지역 간 일반균형을 통해 어떻게 전파되는지를 동태적으로 시뮬레이션한다. 주택 모듈은 [[stock-flow-housing]]에 기초.\n\n- 적용: [[essay2-vacant-conversion-cge]] — [[daejeon-metropolitan-area]] 빈집 정비 정책.\n- 확장: [[appendix-seoul-sejong-highway]] — 교통 인프라(서울–세종 고속도로) 사례.\n- 결과: [[finding-policy-simulation]]. 핵심 분석 대상은 [[spatial-spillover]].\n\n※ 이 논문의 핵심 방법론적 기여. 단, 결과는 탄력성·모형 가정에 민감.\n",
+    "backlinks": [
+     "article:appendix-seoul-sejong-highway",
+     "article:daejeon-metropolitan-area",
+     "article:essay2-vacant-conversion-cge",
+     "article:finding-policy-simulation",
+     "article:overview",
+     "article:overview",
+     "article:stock-flow-housing"
+    ]
+   }
+  },
+  {
+   "id": "article:spatial-spillover",
+   "type": "article",
+   "name": "공간 파급효과 (Spatial Spillover)",
+   "filePath": "spatial-spillover.md",
+   "summary": "한 지점·지역의 변화가 행정구역 경계를 넘어 **인접 지역**으로 전파되는 효과. 이 논문 전체를 관통하는 핵심 개념([[overview]]).",
+   "tags": [
+    "[공간파급",
+    "개념 (concepts)",
+    "군집]",
+    "시너지",
+    "외부효과"
+   ],
+   "complexity": "moderate",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "overview",
+     "ravh",
+     "finding-policy-simulation",
+     "core-structure",
+     "finding-resilience-ranking",
+     "policy-implications"
+    ],
+    "category": "개념 (Concepts)",
+    "content": "---\ntitle: 공간 파급효과 (Spatial Spillover)\ncategory: 개념\ntags: [공간파급, 외부효과, 시너지, 군집]\n---\n\n# 공간 파급효과 (Spatial Spillover)\n\n한 지점·지역의 변화가 행정구역 경계를 넘어 **인접 지역**으로 전파되는 효과. 이 논문 전체를 관통하는 핵심 개념([[overview]]).\n\n- 에세이 1: [[ravh]] 군집이 광역으로 외부효과를 확산.\n- 에세이 2: 빈집 정비 정책 효과가 대상 시장을 넘어 주변 주택시장으로 파급([[finding-policy-simulation]]).\n- 에세이 3: 인접한 회복력 우수 지역과의 상호작용이 **시너지**를 낳음([[core-structure]], [[finding-resilience-ranking]]).\n\n→ 정책 단위를 행정구역이 아니라 공간 상호작용 단위로 설계해야 한다는 [[policy-implications]]의 근거.\n",
+    "backlinks": [
+     "article:appendix-seoul-sejong-highway",
+     "article:core-structure",
+     "article:crime-mediation",
+     "article:daejeon-metropolitan-area",
+     "article:essay1-crime-externalities",
+     "article:essay2-vacant-conversion-cge",
+     "article:essay3-core-resilience",
+     "article:finding-policy-simulation",
+     "article:finding-price-effects",
+     "article:finding-resilience-ranking",
+     "article:overview",
+     "article:policy-implications",
+     "article:ravh",
+     "article:regional-resilience",
+     "article:spatial-econometrics",
+     "article:spatial-housing-cge"
+    ]
+   }
+  },
+  {
+   "id": "article:stock-flow-housing",
+   "type": "article",
+   "name": "재고-유량 주택공급 모형 (Stock-Flow Housing Supply Model)",
+   "filePath": "stock-flow-housing.md",
+   "summary": "주택을 **재고(stock)**와 신규 공급 **유량(flow)**으로 구분해 시장 동학을 설명하는 이론 틀. 빈집을 유효 공급(재고 활용)으로 전환하는 [[essay2-vacant-conversion-cge]] 정책의 이론적 토대이며, [[spatial-housing-cge]] 모형의 주택 모듈에 반영된다.",
+   "tags": [
+    "[주택공급",
+    "개념 (concepts)",
+    "모형]",
+    "재고유량"
+   ],
+   "complexity": "simple",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "essay2-vacant-conversion-cge",
+     "spatial-housing-cge"
+    ],
+    "category": "개념 (Concepts)",
+    "content": "---\ntitle: 재고-유량 주택공급 모형 (Stock-Flow Housing Supply)\ncategory: 개념\ntags: [주택공급, 재고유량, 모형]\n---\n\n# 재고-유량 주택공급 모형 (Stock-Flow Housing Supply Model)\n\n주택을 **재고(stock)**와 신규 공급 **유량(flow)**으로 구분해 시장 동학을 설명하는 이론 틀. 빈집을 유효 공급(재고 활용)으로 전환하는 [[essay2-vacant-conversion-cge]] 정책의 이론적 토대이며, [[spatial-housing-cge]] 모형의 주택 모듈에 반영된다.\n",
+    "backlinks": [
+     "article:essay2-vacant-conversion-cge",
+     "article:spatial-housing-cge"
+    ]
+   }
+  },
+  {
+   "id": "article:urban-shrinkage",
+   "type": "article",
+   "name": "도시축소 (Urban Shrinkage)",
+   "filePath": "urban-shrinkage.md",
+   "summary": "인구 감소·산업 쇠퇴로 도시의 활력과 수요 기반이 줄어드는 현상. 이 과정에서 [[novh]](자연발생 빈집)가 누적된다. [[essay1-crime-externalities]]의 배경 맥락이자, [[essay2-vacant-conversion-cge]]의 빈집 정비 정책이 대응하려는 문제이기도 하다. 구도심 쇠퇴는 [[daejeon-metropoli...",
+   "tags": [
+    "[도시축소",
+    "개념 (concepts)",
+    "빈집]",
+    "인구감소"
+   ],
+   "complexity": "simple",
+   "knowledgeMeta": {
+    "wikilinks": [
+     "novh",
+     "essay1-crime-externalities",
+     "essay2-vacant-conversion-cge",
+     "daejeon-metropolitan-area"
+    ],
+    "category": "개념 (Concepts)",
+    "content": "---\ntitle: 도시축소 (Urban Shrinkage)\ncategory: 개념\ntags: [도시축소, 인구감소, 빈집]\n---\n\n# 도시축소 (Urban Shrinkage)\n\n인구 감소·산업 쇠퇴로 도시의 활력과 수요 기반이 줄어드는 현상. 이 과정에서 [[novh]](자연발생 빈집)가 누적된다. [[essay1-crime-externalities]]의 배경 맥락이자, [[essay2-vacant-conversion-cge]]의 빈집 정비 정책이 대응하려는 문제이기도 하다. 구도심 쇠퇴는 [[daejeon-metropolitan-area]] 분석의 핵심 무대.\n",
+    "backlinks": [
+     "article:daejeon-metropolitan-area",
+     "article:essay1-crime-externalities",
+     "article:novh",
+     "article:overview"
+    ]
+   }
+  },
+  {
+   "id": "topic:구조-(structure)",
+   "type": "topic",
+   "name": "구조 (Structure)",
+   "summary": "Category from index: 구조 (Structure) (5 articles)",
+   "tags": [
+    "category"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "topic:개념-(concepts)",
+   "type": "topic",
+   "name": "개념 (Concepts)",
+   "summary": "Category from index: 개념 (Concepts) (9 articles)",
+   "tags": [
+    "category"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "topic:방법·데이터-(methods-&-data)",
+   "type": "topic",
+   "name": "방법·데이터 (Methods & Data)",
+   "summary": "Category from index: 방법·데이터 (Methods & Data) (4 articles)",
+   "tags": [
+    "category"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "topic:결과·함의-(findings-&-implications)",
+   "type": "topic",
+   "name": "결과·함의 (Findings & Implications)",
+   "summary": "Category from index: 결과·함의 (Findings & Implications) (4 articles)",
+   "tags": [
+    "category"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "source:dissertation_fulltext",
+   "type": "source",
+   "name": "dissertation_fulltext.txt",
+   "filePath": "raw\\dissertation_fulltext.txt",
+   "summary": "Raw source (.txt, 281 KB)",
+   "tags": [
+    "raw",
+    "txt"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "entity:kim-seulki",
+   "type": "entity",
+   "name": "김슬기 (Kim Seul-ki)",
+   "summary": "2025년 박사학위논문 저자. 도시 빈집 외부효과와 지역 경제 회복력을 다룬 세 편의 에세이를 집필.",
+   "tags": [
+    "entity",
+    "author"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "entity:seoul-sejong-highway",
+   "type": "entity",
+   "name": "서울–세종 고속도로 (Seoul–Sejong Highway)",
+   "summary": "공간 CGE 모형을 교통 인프라에 적용한 부록 사례의 대상 인프라.",
+   "tags": [
+    "entity",
+    "infrastructure",
+    "방법·데이터 (methods & data)"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "entity:gfc-2008",
+   "type": "entity",
+   "name": "2008 글로벌 금융위기 (2008 Global Financial Crisis)",
+   "summary": "에세이 3에서 지역 경제 회복력을 측정하는 기준이 된 경기침체 충격 사건.",
+   "tags": [
+    "entity",
+    "event",
+    "macroeconomics"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "entity:hedonic-price-model",
+   "type": "entity",
+   "name": "헤도닉 가격모형 (Hedonic Price Model)",
+   "summary": "에세이 1에서 빈집의 집값 효과를 추정하기 위해 매개효과 분석과 결합해 사용한 가격 회귀 방법.",
+   "tags": [
+    "entity",
+    "method"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "claim:essay1:crime-mediates-vacancy-price",
+   "type": "claim",
+   "name": "빈집의 범죄 매개 간접 가격효과",
+   "summary": "빈집은 인근 집값을 직접 떨어뜨릴 뿐 아니라 범죄 위험을 높여 간접적으로도 집값을 떨어뜨린다. 발생 유형(자연발생/정비구역)에 따라 메커니즘이 다르다.",
+   "tags": [
+    "claim",
+    "findings"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "claim:essay1:novh-local-ravh-cluster",
+   "type": "claim",
+   "name": "NOVH는 국지적, RAVH는 군집 광역 경로",
+   "summary": "자연발생 빈집(NOVH)은 개별 빈집의 국지적 범죄 위험으로 작동하고, 정비구역 빈집(RAVH)은 여러 빈집의 공간적 군집을 통해 더 넓은 스케일의 파급을 일으킨다.",
+   "tags": [
+    "claim",
+    "findings"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "claim:essay2:policy-spills-beyond-target",
+   "type": "claim",
+   "name": "빈집 정비 정책의 공간 파급",
+   "summary": "빈집을 유효 공급으로 전환하는 정책의 효과는 대상 시장에 머물지 않고 주변 시장으로 파급되며, 교통개발 병행 시 효과가 극대화되나 인근 시장에 부정적 파급이라는 트레이드오프가 발생한다.",
+   "tags": [
+    "claim",
+    "findings"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "claim:essay3:clustered-core-most-resilient",
+   "type": "claim",
+   "name": "군집 중심 구조가 회복력 최고",
+   "summary": "지역 경제 회복력은 중심지 없음 < 단일 중심 < 다중 중심 < 군집 중심 순으로 높아지며, 군집·인접 우수지역과의 공간적 상호작용 시너지가 핵심이다.",
+   "tags": [
+    "claim",
+    "findings"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "claim:essay3:unrelated-variety-buffers-shock",
+   "type": "claim",
+   "name": "비연관 다양성이 외부 충격 완충",
+   "summary": "비연관 다양성은 산업 간 독립성을 높여 외부 충격을 완충하며 다각화가 확대될수록 회복력 증대가 가속되는 반면, 연관 다양성의 효과는 제한적이다.",
+   "tags": [
+    "claim",
+    "findings"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "claim:thesis:cross-boundary-spatial-policy",
+   "type": "claim",
+   "name": "행정 경계를 초월한 공간 통합 정책 필요",
+   "summary": "빈집 외부효과와 지역 회복력 모두 공간 파급을 동반하므로, 행정 경계를 넘어선 공간 통합·맞춤형 정책이 필요하다.",
+   "tags": [
+    "claim",
+    "policy"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "entity:kim-seulgi",
+   "type": "entity",
+   "name": "김슬기 (Kim Seul-gi)",
+   "summary": "2025년 서울대학교 경제학 박사학위논문 「도시 빈집 및 지역회복력에 관한 공간경제 분석」의 저자.",
+   "tags": [
+    "entity",
+    "author",
+    "구조 (structure)"
+   ],
+   "complexity": "simple"
+  },
+  {
+   "id": "entity:seoul-national-university",
+   "type": "entity",
+   "name": "서울대학교 (Seoul National University)",
+   "summary": "김슬기(2025) 경제학 박사학위논문이 제출된 학위 수여 기관.",
+   "tags": [
+    "entity",
+    "organization",
+    "구조 (structure)"
+   ],
+   "complexity": "simple"
+  }
+ ],
+ "edges": [
+  {
+   "source": "article:appendix-seoul-sejong-highway",
+   "target": "article:spatial-housing-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:appendix-seoul-sejong-highway",
+   "target": "article:essay2-vacant-conversion-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:appendix-seoul-sejong-highway",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:core-structure",
+   "target": "article:essay3-core-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:core-structure",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:core-structure",
+   "target": "article:regional-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:core-structure",
+   "target": "article:finding-resilience-ranking",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:crime-mediation",
+   "target": "article:finding-price-effects",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:crime-mediation",
+   "target": "article:novh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:crime-mediation",
+   "target": "article:ravh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:crime-mediation",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:crime-mediation",
+   "target": "article:essay1-crime-externalities",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:crime-mediation",
+   "target": "article:spatial-econometrics",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:daejeon-metropolitan-area",
+   "target": "article:essay2-vacant-conversion-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:daejeon-metropolitan-area",
+   "target": "article:urban-shrinkage",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:daejeon-metropolitan-area",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:daejeon-metropolitan-area",
+   "target": "article:spatial-housing-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:daejeon-metropolitan-area",
+   "target": "article:finding-policy-simulation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "article:novh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "article:urban-shrinkage",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "article:ravh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "article:crime-mediation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "article:finding-price-effects",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "article:spatial-econometrics",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "article:policy-implications",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay2-vacant-conversion-cge",
+   "target": "article:daejeon-metropolitan-area",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay2-vacant-conversion-cge",
+   "target": "article:spatial-housing-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay2-vacant-conversion-cge",
+   "target": "article:stock-flow-housing",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay2-vacant-conversion-cge",
+   "target": "article:finding-policy-simulation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay2-vacant-conversion-cge",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay2-vacant-conversion-cge",
+   "target": "article:policy-implications",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "article:core-structure",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "article:oecd-regions",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "article:finding-resilience-ranking",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "article:industrial-variety",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "article:regional-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "article:policy-implications",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-policy-simulation",
+   "target": "article:essay2-vacant-conversion-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-policy-simulation",
+   "target": "article:spatial-housing-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-policy-simulation",
+   "target": "article:daejeon-metropolitan-area",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-policy-simulation",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-policy-simulation",
+   "target": "article:policy-implications",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-price-effects",
+   "target": "article:essay1-crime-externalities",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-price-effects",
+   "target": "article:crime-mediation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-price-effects",
+   "target": "article:novh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-price-effects",
+   "target": "article:ravh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-price-effects",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-price-effects",
+   "target": "article:policy-implications",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-resilience-ranking",
+   "target": "article:essay3-core-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-resilience-ranking",
+   "target": "article:oecd-regions",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-resilience-ranking",
+   "target": "article:regional-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-resilience-ranking",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-resilience-ranking",
+   "target": "article:core-structure",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-resilience-ranking",
+   "target": "article:industrial-variety",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:finding-resilience-ranking",
+   "target": "article:policy-implications",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:industrial-variety",
+   "target": "article:essay3-core-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:industrial-variety",
+   "target": "article:regional-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:industrial-variety",
+   "target": "article:finding-resilience-ranking",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:novh",
+   "target": "article:urban-shrinkage",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:novh",
+   "target": "article:essay1-crime-externalities",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:novh",
+   "target": "article:ravh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:novh",
+   "target": "article:finding-price-effects",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:novh",
+   "target": "article:crime-mediation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:oecd-regions",
+   "target": "article:essay3-core-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:oecd-regions",
+   "target": "article:regional-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:oecd-regions",
+   "target": "article:core-structure",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:oecd-regions",
+   "target": "article:industrial-variety",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:oecd-regions",
+   "target": "article:finding-resilience-ranking",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:essay1-crime-externalities",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:novh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:ravh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:crime-mediation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:essay2-vacant-conversion-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:spatial-housing-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:daejeon-metropolitan-area",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:essay3-core-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:core-structure",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:industrial-variety",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:regional-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:oecd-regions",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:appendix-seoul-sejong-highway",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:spatial-econometrics",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:policy-implications",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "article:urban-shrinkage",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "article:novh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "article:ravh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "article:crime-mediation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "article:finding-price-effects",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "article:finding-policy-simulation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "article:core-structure",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "article:industrial-variety",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "article:finding-resilience-ranking",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "article:overview",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:ravh",
+   "target": "article:essay1-crime-externalities",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:ravh",
+   "target": "article:crime-mediation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:ravh",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:ravh",
+   "target": "article:novh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:ravh",
+   "target": "article:finding-price-effects",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:regional-resilience",
+   "target": "article:essay3-core-resilience",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:regional-resilience",
+   "target": "article:core-structure",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:regional-resilience",
+   "target": "article:industrial-variety",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:regional-resilience",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:regional-resilience",
+   "target": "article:finding-resilience-ranking",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:regional-resilience",
+   "target": "article:oecd-regions",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-econometrics",
+   "target": "article:essay1-crime-externalities",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-econometrics",
+   "target": "article:crime-mediation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-econometrics",
+   "target": "article:finding-price-effects",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-econometrics",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-housing-cge",
+   "target": "article:stock-flow-housing",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-housing-cge",
+   "target": "article:essay2-vacant-conversion-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-housing-cge",
+   "target": "article:daejeon-metropolitan-area",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-housing-cge",
+   "target": "article:appendix-seoul-sejong-highway",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-housing-cge",
+   "target": "article:finding-policy-simulation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-housing-cge",
+   "target": "article:spatial-spillover",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-spillover",
+   "target": "article:overview",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-spillover",
+   "target": "article:ravh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-spillover",
+   "target": "article:finding-policy-simulation",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-spillover",
+   "target": "article:core-structure",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-spillover",
+   "target": "article:finding-resilience-ranking",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:spatial-spillover",
+   "target": "article:policy-implications",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:stock-flow-housing",
+   "target": "article:essay2-vacant-conversion-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:stock-flow-housing",
+   "target": "article:spatial-housing-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:urban-shrinkage",
+   "target": "article:novh",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:urban-shrinkage",
+   "target": "article:essay1-crime-externalities",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:urban-shrinkage",
+   "target": "article:essay2-vacant-conversion-cge",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:urban-shrinkage",
+   "target": "article:daejeon-metropolitan-area",
+   "type": "related",
+   "direction": "forward",
+   "weight": 0.7
+  },
+  {
+   "source": "article:overview",
+   "target": "topic:구조-(structure)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "topic:구조-(structure)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:essay2-vacant-conversion-cge",
+   "target": "topic:구조-(structure)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "topic:구조-(structure)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:appendix-seoul-sejong-highway",
+   "target": "topic:구조-(structure)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:novh",
+   "target": "topic:개념-(concepts)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:ravh",
+   "target": "topic:개념-(concepts)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:urban-shrinkage",
+   "target": "topic:개념-(concepts)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:crime-mediation",
+   "target": "topic:개념-(concepts)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:spatial-spillover",
+   "target": "topic:개념-(concepts)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:regional-resilience",
+   "target": "topic:개념-(concepts)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:core-structure",
+   "target": "topic:개념-(concepts)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:industrial-variety",
+   "target": "topic:개념-(concepts)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:stock-flow-housing",
+   "target": "topic:개념-(concepts)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:spatial-econometrics",
+   "target": "topic:방법·데이터-(methods-&-data)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:spatial-housing-cge",
+   "target": "topic:방법·데이터-(methods-&-data)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:daejeon-metropolitan-area",
+   "target": "topic:방법·데이터-(methods-&-data)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:oecd-regions",
+   "target": "topic:방법·데이터-(methods-&-data)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:finding-price-effects",
+   "target": "topic:결과·함의-(findings-&-implications)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:finding-policy-simulation",
+   "target": "topic:결과·함의-(findings-&-implications)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:finding-resilience-ranking",
+   "target": "topic:결과·함의-(findings-&-implications)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "topic:결과·함의-(findings-&-implications)",
+   "type": "categorized_under",
+   "direction": "forward",
+   "weight": 0.6
+  },
+  {
+   "source": "article:appendix-seoul-sejong-highway",
+   "target": "article:essay2-vacant-conversion-cge",
+   "type": "builds_on",
+   "direction": "forward",
+   "weight": 0.8,
+   "description": "부록은 본문 에세이 2의 공간 CGE 방법론을 교통 인프라 맥락으로 확장한다."
+  },
+  {
+   "source": "article:appendix-seoul-sejong-highway",
+   "target": "entity:seoul-sejong-highway",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "부록은 서울–세종 고속도로 개발을 구체적 분석 사례로 다룬다."
+  },
+  {
+   "source": "article:appendix-seoul-sejong-highway",
+   "target": "article:essay3-core-resilience",
+   "type": "builds_on",
+   "direction": "forward",
+   "weight": 0.8,
+   "description": "고속도로가 지역 경제 통합(cohesion)을 촉진하는지 분석하여, 공간 통합을 통한 회복력 강화 논지를 확장한다."
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "claim:essay1:crime-mediates-vacancy-price",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "에세이 1이 제시하는 핵심 발견."
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "claim:essay1:novh-local-ravh-cluster",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "에세이 1이 NOVH/RAVH 메커니즘 차이를 발견."
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "entity:hedonic-price-model",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "에세이 1은 헤도닉 가격모형과 매개효과 분석을 결합해 추정한다."
+  },
+  {
+   "source": "article:essay2-vacant-conversion-cge",
+   "target": "claim:essay2:policy-spills-beyond-target",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "에세이 2의 핵심 발견."
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "claim:essay3:clustered-core-most-resilient",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "에세이 3의 핵심 발견(회복력 순위)."
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "claim:essay3:unrelated-variety-buffers-shock",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "에세이 3의 산업 다양성 관련 발견."
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "entity:gfc-2008",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "2008 글로벌 금융위기 충격을 회복력 측정 기준으로 사용."
+  },
+  {
+   "source": "article:finding-resilience-ranking",
+   "target": "entity:gfc-2008",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "회복력 순위 결과가 2008 금융위기를 대상으로 도출됨."
+  },
+  {
+   "source": "article:overview",
+   "target": "entity:kim-seulki",
+   "type": "authored_by",
+   "direction": "forward",
+   "weight": 0.6,
+   "description": "위키 전체가 김슬기 2025 박사학위논문에 근거."
+  },
+  {
+   "source": "article:overview",
+   "target": "claim:thesis:cross-boundary-spatial-policy",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "논문 전체를 관통하는 공간 통합 정책 논지."
+  },
+  {
+   "source": "article:essay1-crime-externalities",
+   "target": "source:dissertation_fulltext",
+   "type": "cites",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "에세이 1(논문 2장)은 박사학위논문 본문에 근거."
+  },
+  {
+   "source": "article:essay2-vacant-conversion-cge",
+   "target": "source:dissertation_fulltext",
+   "type": "cites",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "에세이 2(논문 3장)는 박사학위논문 본문에 근거."
+  },
+  {
+   "source": "article:essay3-core-resilience",
+   "target": "source:dissertation_fulltext",
+   "type": "cites",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "에세이 3(논문 4장)은 박사학위논문 본문에 근거."
+  },
+  {
+   "source": "article:daejeon-metropolitan-area",
+   "target": "claim:essay2:policy-spills-beyond-target",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "대전 대도시권은 정책의 공간 파급을 시뮬레이션하는 구체 사례 지역."
+  },
+  {
+   "source": "article:core-structure",
+   "target": "claim:essay3:clustered-core-most-resilient",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "중심지 구조 유형 분류가 군집 중심 최고 회복력 주장을 뒷받침."
+  },
+  {
+   "source": "article:industrial-variety",
+   "target": "claim:essay3:unrelated-variety-buffers-shock",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "산업 다양성 개념이 비연관 다양성의 충격 완충 주장을 뒷받침."
+  },
+  {
+   "source": "article:overview",
+   "target": "entity:kim-seulgi",
+   "type": "authored_by",
+   "direction": "forward",
+   "weight": 0.6,
+   "description": "논문은 김슬기(2025)가 저술한 서울대학교 경제학 박사학위논문이다."
+  },
+  {
+   "source": "article:overview",
+   "target": "entity:seoul-national-university",
+   "type": "cites",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "논문이 서울대학교에 제출된 박사학위논문임을 명시."
+  },
+  {
+   "source": "article:overview",
+   "target": "source:dissertation_fulltext",
+   "type": "cites",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "개요는 학위논문 전문(원문)을 요약·참조한다."
+  },
+  {
+   "source": "article:regional-resilience",
+   "target": "entity:gfc-2008",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "2008 글로벌 금융위기는 지역 경제 회복력을 측정하는 외부 충격의 구체적 사례."
+  },
+  {
+   "source": "article:oecd-regions",
+   "target": "entity:gfc-2008",
+   "type": "exemplifies",
+   "direction": "forward",
+   "weight": 0.7,
+   "description": "OECD 지역 회복력 비교는 2008 금융위기 충격을 분석 기준으로 삼는다."
+  },
+  {
+   "source": "article:ravh",
+   "target": "article:novh",
+   "type": "contradicts",
+   "direction": "forward",
+   "weight": 0.9,
+   "description": "RAVH(군집 효과 중심, 개별 거리 효과 -0.04%)는 NOVH(개별 거리 효과 강함, -0.45%)와 대비되는 작동 메커니즘을 가진 대조 개념이다."
+  },
+  {
+   "source": "article:spatial-housing-cge",
+   "target": "article:stock-flow-housing",
+   "type": "builds_on",
+   "direction": "forward",
+   "weight": 0.8,
+   "description": "공간 CGE 모형의 주택 모듈은 재고-유량 주택공급 모형 이론에 기초해 구축된다."
+  },
+  {
+   "source": "article:appendix-seoul-sejong-highway",
+   "target": "article:spatial-housing-cge",
+   "type": "builds_on",
+   "direction": "forward",
+   "weight": 0.8,
+   "description": "부록은 동태 공간 CGE 모형을 교통 인프라 사례로 확장 적용한다."
+  },
+  {
+   "source": "article:spatial-housing-cge",
+   "target": "entity:kim-seulgi",
+   "type": "authored_by",
+   "direction": "forward",
+   "weight": 0.6,
+   "description": "동태 공간 CGE 모형은 저자가 직접 개발한 본 논문의 핵심 방법론적 기여이다."
+  },
+  {
+   "source": "article:spatial-econometrics",
+   "target": "article:spatial-spillover",
+   "type": "builds_on",
+   "direction": "forward",
+   "weight": 0.8,
+   "description": "공간계량 추정은 공간 파급효과를 명시적으로 모형화하는 것을 핵심으로 한다."
+  },
+  {
+   "source": "article:policy-implications",
+   "target": "article:spatial-spillover",
+   "type": "builds_on",
+   "direction": "forward",
+   "weight": 0.8,
+   "description": "정책을 행정구역이 아닌 공간 상호작용 단위로 설계해야 한다는 함의는 공간 파급효과 개념을 근거로 도출된다."
+  }
+ ],
+ "layers": [
+  {
+   "id": "layer:구조-(structure)",
+   "name": "구조 (Structure)",
+   "description": "구조 (Structure) (18 nodes)",
+   "nodeIds": [
+    "article:overview",
+    "article:essay1-crime-externalities",
+    "article:essay2-vacant-conversion-cge",
+    "article:essay3-core-resilience",
+    "article:appendix-seoul-sejong-highway",
+    "topic:구조-(structure)",
+    "entity:seoul-sejong-highway",
+    "claim:essay1:crime-mediates-vacancy-price",
+    "claim:essay1:novh-local-ravh-cluster",
+    "entity:hedonic-price-model",
+    "claim:essay2:policy-spills-beyond-target",
+    "claim:essay3:clustered-core-most-resilient",
+    "claim:essay3:unrelated-variety-buffers-shock",
+    "entity:gfc-2008",
+    "entity:kim-seulki",
+    "claim:thesis:cross-boundary-spatial-policy",
+    "entity:kim-seulgi",
+    "entity:seoul-national-university"
+   ]
+  },
+  {
+   "id": "layer:개념-(concepts)",
+   "name": "개념 (Concepts)",
+   "description": "개념 (Concepts) (10 nodes)",
+   "nodeIds": [
+    "article:novh",
+    "article:ravh",
+    "article:urban-shrinkage",
+    "article:crime-mediation",
+    "article:spatial-spillover",
+    "article:regional-resilience",
+    "article:core-structure",
+    "article:industrial-variety",
+    "article:stock-flow-housing",
+    "topic:개념-(concepts)"
+   ]
+  },
+  {
+   "id": "layer:방법·데이터-(methods-&-data)",
+   "name": "방법·데이터 (Methods & Data)",
+   "description": "방법·데이터 (Methods & Data) (5 nodes)",
+   "nodeIds": [
+    "article:spatial-econometrics",
+    "article:spatial-housing-cge",
+    "article:daejeon-metropolitan-area",
+    "article:oecd-regions",
+    "topic:방법·데이터-(methods-&-data)"
+   ]
+  },
+  {
+   "id": "layer:결과·함의-(findings-&-implications)",
+   "name": "결과·함의 (Findings & Implications)",
+   "description": "결과·함의 (Findings & Implications) (5 nodes)",
+   "nodeIds": [
+    "article:finding-price-effects",
+    "article:finding-policy-simulation",
+    "article:finding-resilience-ranking",
+    "article:policy-implications",
+    "topic:결과·함의-(findings-&-implications)"
+   ]
+  },
+  {
+   "id": "layer:other",
+   "name": "Other",
+   "description": "Uncategorized nodes (1)",
+   "nodeIds": [
+    "source:dissertation_fulltext"
+   ]
+  }
+ ],
+ "tour": [
+  {
+   "order": 1,
+   "title": "구조 (Structure)",
+   "description": "Explore the 구조 (Structure) section (5 articles)",
+   "nodeIds": [
+    "article:overview",
+    "article:essay1-crime-externalities",
+    "article:essay2-vacant-conversion-cge"
+   ]
+  },
+  {
+   "order": 2,
+   "title": "개념 (Concepts)",
+   "description": "Explore the 개념 (Concepts) section (9 articles)",
+   "nodeIds": [
+    "article:novh",
+    "article:ravh",
+    "article:urban-shrinkage"
+   ]
+  },
+  {
+   "order": 3,
+   "title": "방법·데이터 (Methods & Data)",
+   "description": "Explore the 방법·데이터 (Methods & Data) section (4 articles)",
+   "nodeIds": [
+    "article:spatial-econometrics",
+    "article:spatial-housing-cge",
+    "article:daejeon-metropolitan-area"
+   ]
+  },
+  {
+   "order": 4,
+   "title": "결과·함의 (Findings & Implications)",
+   "description": "Explore the 결과·함의 (Findings & Implications) section (4 articles)",
+   "nodeIds": [
+    "article:finding-price-effects",
+    "article:finding-policy-simulation",
+    "article:finding-resilience-ranking"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# OS
+Thumbs.db
+ehthumbs.db
+.DS_Store
+desktop.ini
+
+# 임시/중간 산출물
+*.tmp
+**/.understand-anything/intermediate/
+
+# 원본 저작물(저작권) — 실수로 커밋 방지
+**/raw/
